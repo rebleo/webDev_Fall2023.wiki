@@ -13,4 +13,4 @@
 * Reading:  
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
 * Create a web page that responds to the reading. Must include text and image. 
-* post a link to your Bush response here
+* post a link to your Bush response [here](https://github.com/rebleo/webDev_Fall2023/wiki/Week-02#monday-september-18)
