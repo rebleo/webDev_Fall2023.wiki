@@ -10,4 +10,4 @@
   * Alicia - [Vannevar Bush Response](https://docs.google.com/document/d/1Cs30gVSyitO_JvMnoj4KR8Up3abpfUliH2xF7MoioZg/edit?usp=sharing)
   * Reese - [Vannevar Bush Response](https://docs.google.com/document/d/1xgxruniVpgv4tgKl9j-bKa719ESDuM2KUQjKjCb-BTQ/edit?usp=sharing)
   * Baraka - [Vannevar Bush Response](https://docs.google.com/document/d/1usPs1XnYiqLLJROmKKDASOmSAi0V4G7U0qkEzxWGrnw/edit?usp=sharing)
-
+  * Christ - [vannear bush response](https://x.com/Christ3539/status/1703500980975812778?s=20)
