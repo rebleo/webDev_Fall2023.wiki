@@ -7,4 +7,5 @@
   * Anna - [Bush Response Repo](https://github.com/azheng9096/IDM-Web-Dev/tree/main/week01), [Bush Response Webpage](https://azheng9096.github.io/IDM-Web-Dev/week01/)
   * Jacie - [Vannevar Bush Website.pdf](https://github.com/rebleo/webDev_Fall2023/files/12668103/Vannevar.Bush.Website.pdf)
   * Chaemin - [Vannevar Bush Response Webpage](https://killerwhalee.github.io/WebDev_NYUIDM/)
+  * Alicia - [Vannevar Bush Response](https://docs.google.com/document/d/1Cs30gVSyitO_JvMnoj4KR8Up3abpfUliH2xF7MoioZg/edit?usp=sharing)
 
