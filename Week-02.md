@@ -15,3 +15,5 @@
 
 #### Wednesday September 20
 * Reading - [Long Live the Web](https://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berner's Lee, 2010
+* Create a webpage in response to the above
+* crete a website using github pages for use in this class
