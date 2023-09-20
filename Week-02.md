@@ -12,6 +12,7 @@
   * Baraka - [Vannevar Bush Response](https://docs.google.com/document/d/1usPs1XnYiqLLJROmKKDASOmSAi0V4G7U0qkEzxWGrnw/edit?usp=sharing)
   * Christ - [vannear bush response](https://0christ1.github.io/Hw1/index.html)
   * Ian - [Vannevar Bush Response](https://github.com/IanMcCullough123/webDevel/tree/main)
+  * George - [Vannevar Bush Response](https://github.com/George-H12/WebDev-HW1/blob/main/weDev_hw1_img.png)
 
 #### Wednesday September 20
 * Reading - [Long Live the Web](https://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berner's Lee, 2010
