@@ -11,3 +11,6 @@
   * Reese - [Vannevar Bush Response](https://docs.google.com/document/d/1xgxruniVpgv4tgKl9j-bKa719ESDuM2KUQjKjCb-BTQ/edit?usp=sharing)
   * Baraka - [Vannevar Bush Response](https://docs.google.com/document/d/1usPs1XnYiqLLJROmKKDASOmSAi0V4G7U0qkEzxWGrnw/edit?usp=sharing)
   * Christ - [vannear bush response](https://0christ1.github.io/Hw1/index.html)
+
+#### Wednesday September 20
+* Reading - [Long Live the Web](https://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berner's Lee, 2010
