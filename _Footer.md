@@ -1,1 +1,0 @@
-George - [Vannevar Bush Response](https://github.com/George-H12/WebDev-HW1/blob/main/weDev_hw1_img.png)
