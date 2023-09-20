@@ -9,4 +9,5 @@
   * Chaemin - [Vannevar Bush Response Webpage](https://killerwhalee.github.io/WebDev_NYUIDM/)
   * Alicia - [Vannevar Bush Response](https://docs.google.com/document/d/1Cs30gVSyitO_JvMnoj4KR8Up3abpfUliH2xF7MoioZg/edit?usp=sharing)
   * Reese - [Vannevar Bush Response](https://docs.google.com/document/d/1xgxruniVpgv4tgKl9j-bKa719ESDuM2KUQjKjCb-BTQ/edit?usp=sharing)
+  * Baraka - [Vannevar Bush Response](https://docs.google.com/document/d/1usPs1XnYiqLLJROmKKDASOmSAi0V4G7U0qkEzxWGrnw/edit?usp=sharing)
 
