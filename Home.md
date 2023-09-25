@@ -4,3 +4,4 @@ Welcome to the webDev_Fall2023 wiki!
 * Filippa - [Class Site](https://filistr.github.io/)
 * Anna - [Class Site](https://azheng9096.github.io/IDM-Web-Dev/)
 * Taneim - [Class Site](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/)
+* Alicia - [Class Site](https://alicia118.github.io/combinedpgs.html)
