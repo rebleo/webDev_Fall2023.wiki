@@ -4,5 +4,5 @@
    * Chaemin - [Website](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment2/assignment2.html)
    * Anna - [Repo](https://github.com/azheng9096/IDM-Web-Dev/tree/main/week02), [Website](https://azheng9096.github.io/IDM-Web-Dev/week02/)
    * Alicia - [Repo](https://github.com/aLIcia118/aLIcia118.github.io), [Website](https://alicia118.github.io/week2hw.html)
-
+   * Seunghwa - [Website](https://hugeswan.github.io/WebDevFall2023_NYU/HW2/)
 #### Wednesday September 27
