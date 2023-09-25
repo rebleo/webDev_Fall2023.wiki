@@ -12,6 +12,7 @@
    * Baraka - [Repo](https://github.com/BarakaKautsar/Intro-To-WebDev/tree/master/Week%203), [Website](https://barakakautsar.github.io/Intro-To-WebDev/Week%203/index.html)
    * Christ - [Website](https://0christ1.github.io/Hw2)
    * Filippa - [Long Live the Web Response](https://filistr.github.io/assignment02/index.html)
+   * Sanjana - [Long Live the Web website](https://mysterygirl18.github.io/hw2/index.html)
 
 #### Wednesday September 27
 
