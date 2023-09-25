@@ -13,6 +13,7 @@
    * Christ - [Website](https://0christ1.github.io/Hw2/index.html)
    * Filippa - [Long Live the Web Response](https://filistr.github.io/assignment02/index.html)
    * Sanjana - [Long Live the Web website](https://mysterygirl18.github.io/hw2/index.html)
+   * Reese - [Long Live the Web Response](https://docs.google.com/document/d/1U6W2KQO5F66rFPFwm2obANNwbX0zDO7x52Ysav4AGwc/edit?usp=sharing)
 
 #### Wednesday September 27
 
