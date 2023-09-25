@@ -1,6 +1,5 @@
 Welcome to the webDev_Fall2023 wiki!
-#### Class participants:
-* Rebecca - [Groovy Class Site for Ballers](https://rebleo.github.io/)
+#### Class participants' sites:
   * Reese
   * Checo - [Class Site](https://checocadena.github.io/landing)
   * Christ - [Class Site](https://0christ1.github.io)
