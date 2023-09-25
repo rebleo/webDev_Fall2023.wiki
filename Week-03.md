@@ -25,7 +25,7 @@ Begin building out your homepage with links to each week's assignment. Add a lin
 #### Assignment for Monday
 1. Read (watch): [Ways of Seeing epidose 1](https://www.youtube.com/watch?v=0pDE4VX_9Kk&themeRefresh=1) - Jon Berger, 1972
 2. Do these two [CSS positioning tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning) [mutiple-colum layout](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Multiple-column_Layout)
-3. Using what you learned from the above tutorials - create a website with an external styling sheet that responds to the Berger "reading." 
+3. Using what you learned from the above tutorials - create a website with at least two html pages controlled by one external styling sheet that responds to the Berger "reading." 
 
 Post a link to your response to week 04 of the wiki
 
