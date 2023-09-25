@@ -1,6 +1,7 @@
 Welcome to the webDev_Fall2023 wiki!
 #### Class participants:
 * Rebecca - [Groovy Class Site for Ballers](https://rebleo.github.io/)
+* Christ - [Class Site](https://0christ1.github.io)
 * Filippa - [Class Site](https://filistr.github.io/)
 * Anna - [Class Site](https://azheng9096.github.io/IDM-Web-Dev/)
 * Taneim - [Class Site](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/)
