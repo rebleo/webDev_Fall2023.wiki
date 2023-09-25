@@ -5,4 +5,5 @@
    * Anna - [Repo](https://github.com/azheng9096/IDM-Web-Dev/tree/main/week02), [Website](https://azheng9096.github.io/IDM-Web-Dev/week02/)
    * Alicia - [Repo](https://github.com/aLIcia118/aLIcia118.github.io), [Website](https://alicia118.github.io/week2hw.html)
    * Seunghwa - [Website](https://hugeswan.github.io/WebDevFall2023_NYU/HW2/)
+   * Jacie - [Berners-Lee Response Document] (https://docs.google.com/document/d/1JQdzQPDQtzaj_M6-mxechARHH_Gsxm9-z3ibeJ2dlYM/edit?usp=sharing)
 #### Wednesday September 27
