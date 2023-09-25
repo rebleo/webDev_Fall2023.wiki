@@ -9,5 +9,6 @@
    * Checo - [Website](https://checocadena.github.io/Website2)
    * Christ - [Repo](https://github.com/0Christ1/0christ1.github.io/tree/main/Hw2), [Website](https://0christ1.github.io/Hw2/index.html)
    * Ian- [Response Site](https://github.com/IanMcCullough123/webDevel/tree/main/Week%202)
+   * Taneim [Repo](https://github.com/BlueTitanium/IDM-Web-Dev-Fall-2023/tree/main/Week-02-HW), [Website](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-02-HW/index.html)
 
 #### Wednesday September 27
