@@ -10,7 +10,7 @@
    * Ian- [Response Site](https://github.com/IanMcCullough123/webDevel/tree/main/Week%202)
    * Taneim [Repo](https://github.com/BlueTitanium/IDM-Web-Dev-Fall-2023/tree/main/Week-02-HW), [Website](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-02-HW/index.html)
    * Baraka - [Repo](https://github.com/BarakaKautsar/Intro-To-WebDev/tree/master/Week%203), [Website](https://barakakautsar.github.io/Intro-To-WebDev/Week%203/index.html)
-   * Christ - [Website](https://0christ1.github.io/Hw2)
+   * Christ - [Website](https://0christ1.github.io/Hw2/index.html)
    * Filippa - [Long Live the Web Response](https://filistr.github.io/assignment02/index.html)
    * Sanjana - [Long Live the Web website](https://mysterygirl18.github.io/hw2/index.html)
 
