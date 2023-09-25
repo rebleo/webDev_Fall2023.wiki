@@ -15,6 +15,7 @@
   * George - [Vannevar Bush Response](https://github.com/George-H12/WebDev-HW1/blob/main/weDev_hw1_img.png)
   * Checo - [Vannevar Bush Response](https://checocadena.github.io/Website1)
   * Seunghwa - [Vannevar Bush Response](https://hugeswan.github.io/WebDevFall2023_NYU/HW1)
+  * Sanjana - [Vannevar Bush Response](https://mysterygirl18.github.io/hw1/index.html)
 
 
 #### Wednesday September 20
