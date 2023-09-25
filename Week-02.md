@@ -15,6 +15,7 @@
   * George - [Vannevar Bush Response](https://github.com/George-H12/WebDev-HW1/blob/main/weDev_hw1_img.png)
   * Checo - [Vannevar Bush Response](https://checocadena.github.io/Website1)
 
+
 #### Wednesday September 20
 * Reading - [Long Live the Web](https://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berner's Lee, 2010
 * Create a webpage in response to the above
