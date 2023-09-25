@@ -14,6 +14,7 @@
   * Ian - [Vannevar Bush Response](https://github.com/IanMcCullough123/webDevel/tree/main/Week%201)
   * George - [Vannevar Bush Response](https://github.com/George-H12/WebDev-HW1/blob/main/weDev_hw1_img.png)
   * Checo - [Vannevar Bush Response](https://checocadena.github.io/Website1)
+  * Seunghwa - [Vannevar Bush Response](https://hugeswan.github.io/WebDevFall2023_NYU/HW1)
 
 
 #### Wednesday September 20
