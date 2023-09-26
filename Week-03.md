@@ -1,6 +1,6 @@
 #### Monday September 25
 * Long Live The Web Response Sites
-   * George - [Website](https://github.com/kaitouesugi25/kaitouesugi25.github.io)
+   * Kaito - [Website](https://github.com/kaitouesugi25/kaitouesugi25.github.io)
    * George - [Website](https://george-h12.github.io/WebDev-HW2/), [Repo](https://github.com/George-H12/WebDev-HW2)
    * Chaemin - [Website](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment2/assignment2.html)
    * Anna - [Repo](https://github.com/azheng9096/IDM-Web-Dev/tree/main/week02), [Website](https://azheng9096.github.io/IDM-Web-Dev/week02/)
