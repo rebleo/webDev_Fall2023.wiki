@@ -14,5 +14,5 @@ Welcome to the webDev_Fall2023 wiki!
   * Seunghwa
   * Baraka - [Class Site](https://barakakautsar.github.io/Intro-To-WebDev/index.html)
   * Filippa - [Class Site](https://filistr.github.io/)
-  * Kaito
+  * Kaito - [Class Site](https://kaitouesugi25.github.io/)
   * Anna  - [Class Site](https://azheng9096.github.io/IDM-Web-Dev/)
