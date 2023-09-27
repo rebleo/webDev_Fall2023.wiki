@@ -21,9 +21,8 @@ Begin building out your homepage with links to each week's assignment. Add a lin
 
 #### Wednesday September 27
 * Quick look at class sites
-* HTML crash course
 * Intro to CSS
-* Code / Github studio jam 
+* intro to Ways of Seeing
 
 #### Assignment for Monday
 1. Read (watch): [Ways of Seeing epidose 1](https://www.youtube.com/watch?v=0pDE4VX_9Kk&themeRefresh=1) - Jon Berger, 1972
