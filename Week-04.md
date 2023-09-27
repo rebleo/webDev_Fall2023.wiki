@@ -18,6 +18,9 @@
   * Kaito
   * Anna
 
+##### Assignment for Wednesday:
+Do the following tuturial games:
+  * [Flexbox Froggy](https://flexboxfroggy.com/)
+  * [Grid Garden](https://cssgridgarden.com/)
 
-
-#### Monday October 4
+#### Wednesday October 4
