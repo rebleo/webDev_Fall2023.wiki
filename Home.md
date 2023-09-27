@@ -4,7 +4,7 @@ Welcome to the webDev_Fall2023 wiki!
   * Reese
   * Checo - [Class Site](https://checocadena.github.io/landing)
   * Sophia
-  * George
+  * George - [Class Site](https://george-h12.github.io/myWebDevSite/)
   * Jacie
   * Sanjana - [My Class Site](https://mysterygirl18.github.io/)
   * Alicia - [Class Site](https://alicia118.github.io/combinedpgs.html)
