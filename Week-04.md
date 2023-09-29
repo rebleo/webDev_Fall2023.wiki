@@ -16,7 +16,7 @@
   * Baraka
   * Filippa
   * Kaito
-  * Anna
+  * Anna - ["I hope he will consider what I arrange, but be skeptical of it"](https://azheng9096.github.io/IDM-Web-Dev/week03/)
 
 ##### Assignment for Wednesday:
 Do the following tuturial games:
