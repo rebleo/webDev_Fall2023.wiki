@@ -11,7 +11,7 @@
   * Alicia
   * Chaemin
   * Ian
-  * Taneim
+  * Taneim [“THE IMAGES MAY BE LIKE WORDS, BUT THERE IS NO DIALOGUE YET. YOU CANNOT REPLY TO ME”](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-03-HW/index.html)
   * Seunghwa
   * Baraka
   * Filippa
