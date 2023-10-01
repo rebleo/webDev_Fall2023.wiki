@@ -24,3 +24,4 @@ Do the following tuturial games:
   * [Grid Garden](https://cssgridgarden.com/)
 
 #### Wednesday October 4
+* intro to net.art
