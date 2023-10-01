@@ -5,7 +5,7 @@
   * stndt 1 - [title your site your favorite quote from the reading"]
   * Reese
   * Checo
-  * Christ
+  * Christ - ["There, Everthing Belongs to the Same Visual Language"](https://0christ1.github.io/Hw3/)
   * Sophia
   * George
   * Jacie
