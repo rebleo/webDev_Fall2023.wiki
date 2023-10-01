@@ -15,7 +15,7 @@
   * Ian
   * Taneim - [“THE IMAGES MAY BE LIKE WORDS, BUT THERE IS NO DIALOGUE YET. YOU CANNOT REPLY TO ME”](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-03-HW/index.html)
   * Seunghwa
-  * Baraka
+  * Baraka - ["I am an eye, a mechanical eye"](https://barakakautsar.github.io/Intro-To-WebDev/Week%204/index.html)
   * Filippa
   * Kaito
   * Anna - ["I hope he will consider what I arrange, but be skeptical of it"](https://azheng9096.github.io/IDM-Web-Dev/week03/)
