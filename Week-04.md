@@ -3,7 +3,7 @@
 * flex / grid display
 * Ways of Seeing Response Sites:
   * stndt 1 - [title your site your favorite quote from the reading"]
-  * Reese
+  * Reese - ["this uninterrupted silence and the stillness of a painting can be very striking"](https://reeseanspaugh03.github.io/WoSWebsite/)
   * Checo
   * Christ - ["There, Everthing Belongs to the Same Visual Language"](https://0christ1.github.io/Hw3/)
   * Sophia
