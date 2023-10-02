@@ -4,7 +4,7 @@
 * Ways of Seeing Response Sites:
   * stndt 1 - [title your site your favorite quote from the reading"]
   * Reese - ["this uninterrupted silence and the stillness of a painting can be very striking"](https://reeseanspaugh03.github.io/WoSWebsite/)
-  * Checo
+  * Checo - ["This Isn't John Berger"](https://checocadena.github.io/Berger1.html)
   * Christ - ["There, Everthing Belongs to the Same Visual Language"](https://0christ1.github.io/HW3/)
   * Sophia
   * George - ["The images come to you, you do not go to them"](https://george-h12.github.io/WebDev4/) 
