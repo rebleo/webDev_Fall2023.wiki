@@ -11,7 +11,7 @@
   * Jacie - ["I free myself for today and for ever from human immobility"](https://docs.google.com/document/d/1Pt2mLx9A26iwvpnGD0xWjgUGJt3JWAT-E3FTg1iClDA/edit?usp=sharing)
   * Sanjana
   * Alicia - [“reproduction makes the meaning of works of art ambiguous”](https://alicia118.github.io/week3part1hw.html)
-  * Chaemin
+  * Chaemin - ["New Era, with New Art - with John Berger"](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment3/assignment3.html)
   * Ian
   * Taneim - [“THE IMAGES MAY BE LIKE WORDS, BUT THERE IS NO DIALOGUE YET. YOU CANNOT REPLY TO ME”](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-03-HW/index.html)
   * Seunghwa
