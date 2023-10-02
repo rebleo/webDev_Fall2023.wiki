@@ -10,7 +10,7 @@
   * George
   * Jacie
   * Sanjana
-  * Alicia
+  * Alicia - [“reproduction makes the meaning of works of art ambiguous”](https://alicia118.github.io/week3part1hw.html)
   * Chaemin
   * Ian
   * Taneim - [“THE IMAGES MAY BE LIKE WORDS, BUT THERE IS NO DIALOGUE YET. YOU CANNOT REPLY TO ME”](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-03-HW/index.html)
