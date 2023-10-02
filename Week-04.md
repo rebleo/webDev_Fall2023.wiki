@@ -8,7 +8,7 @@
   * Christ - ["There, Everthing Belongs to the Same Visual Language"](https://0christ1.github.io/Hw3/)
   * Sophia
   * George
-  * Jacie
+  * Jacie - ["I free myself for today and for ever from human immobility"](https://docs.google.com/document/d/1Pt2mLx9A26iwvpnGD0xWjgUGJt3JWAT-E3FTg1iClDA/edit?usp=sharing)
   * Sanjana
   * Alicia - [“reproduction makes the meaning of works of art ambiguous”](https://alicia118.github.io/week3part1hw.html)
   * Chaemin
