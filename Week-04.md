@@ -9,7 +9,7 @@
   * Sophia
   * George - ["The images come to you, you do not go to them"](https://george-h12.github.io/WebDev4/) 
   * Jacie - ["I free myself for today and for ever from human immobility"](https://docs.google.com/document/d/1Pt2mLx9A26iwvpnGD0xWjgUGJt3JWAT-E3FTg1iClDA/edit?usp=sharing)
-  * Sanjana
+  * Sanjana - ["Perspective makes the eye the centre of the visible world."](https://mysterygirl18.github.io/hw3/index.html) 
   * Alicia - [“reproduction makes the meaning of works of art ambiguous”](https://alicia118.github.io/week3part1hw.html)
   * Chaemin - ["by Anybody, for Their Own Purpose"](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment3/assignment3.html)
   * Ian - ["Seeing Comes Before Words"](https://ianmccullough123.github.io/webDevel/Week%203/index.html)
