@@ -12,7 +12,7 @@
   * Sanjana
   * Alicia - [“reproduction makes the meaning of works of art ambiguous”](https://alicia118.github.io/week3part1hw.html)
   * Chaemin - ["New Era, with New Art - with John Berger"](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment3/assignment3.html)
-  * Ian
+  * Ian - ["Seeing comes before words."](https://ianmccullough123.github.io/webDevel/Week%203/index.html)
   * Taneim - [“THE IMAGES MAY BE LIKE WORDS, BUT THERE IS NO DIALOGUE YET. YOU CANNOT REPLY TO ME”](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-03-HW/index.html)
   * Seunghwa
   * Baraka - ["I am an eye, a mechanical eye"](https://barakakautsar.github.io/Intro-To-WebDev/Week%204/index.html)
