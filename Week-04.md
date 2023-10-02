@@ -16,7 +16,7 @@
   * Taneim - [“THE IMAGES MAY BE LIKE WORDS, BUT THERE IS NO DIALOGUE YET. YOU CANNOT REPLY TO ME”](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-03-HW/index.html)
   * Seunghwa
   * Baraka - ["I am an eye, a mechanical eye"](https://barakakautsar.github.io/Intro-To-WebDev/Week%204/index.html)
-  * Filippa - ["You have been waiting impatiently for the camera to go in to examine details"](http://127.0.0.1:3000/DMUY2193/filistr.github.io/assignment03/index.html)
+  * Filippa - ["You have been waiting impatiently for the camera to go in to examine details"](https://filistr.github.io/assignment03/index.html)
   * Kaito - ["Reproduction of Image John Berger"](https://kaitouesugi25.github.io/HW3/KaitoUesugiHW3.html)
   * Anna - ["I hope he will consider what I arrange, but be skeptical of it"](https://azheng9096.github.io/IDM-Web-Dev/week03/)
 
