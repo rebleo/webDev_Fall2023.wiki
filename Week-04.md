@@ -30,5 +30,4 @@ Do the following tuturial games:
 * intro to pair programming project
 
 ##### Assignment for Monday
-* Read - [Web 2.0 Surveillance and Art](http://fuchs.uti.at/wp-content/uploads/Surveillance_NetWorks.pdf) - Christian Fuchs, 2012
-* Using flex and/or grid display, create a response to the reading. It can be a creative interpretation or standard reading response. Post a link on Week 05 on the wiki
+* Be in contact with your partner about which artwork you are most interested in. Post a link here to the artwork itself to "claim" it. No two pairs can report on the same art work. 
