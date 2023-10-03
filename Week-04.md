@@ -27,7 +27,7 @@
   * Kaito - ["Reproduction of Image John Berger"](https://kaitouesugi25.github.io/HW3/KaitoUesugiHW3.html)
   * Anna - ["I hope he will consider what I arrange, but be skeptical of it"](https://azheng9096.github.io/IDM-Web-Dev/week03/)
 
-##### Assignment for Wednesday:
+##### Assignment for Wednesday 10/4:
 Do the following tuturial games:
   * [Flexbox Froggy](https://flexboxfroggy.com/)
   * [Grid Garden](https://cssgridgarden.com/)
