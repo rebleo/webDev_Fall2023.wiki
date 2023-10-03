@@ -1,19 +1,7 @@
-* Respnsoe sites
-  * Reese
-  * Checo
-  * Christ
-  * Sophia
-  * George
-  * Jacie
-  * Sanjana
-  * Alicia
-  * Chaemin
-  * Ian
-  * Taneim
-  * Seunghwa
-  * Baraka
-  * Filippa
-  * Kaito
-  * Anna
+##### Monday October 16
+* pair programming net.art presentations
+
+##### Wednesday October 18
+* pair programming net.art presentations, part ii if need be
 
 TBD --  Read - [Web 2.0 Surveillance and Art](http://fuchs.uti.at/wp-content/uploads/Surveillance_NetWorks.pdf) - Christian Fuchs, 2012
