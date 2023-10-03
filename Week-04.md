@@ -26,6 +26,8 @@ Do the following tuturial games:
 
 #### Wednesday October 4
 * intro to net.art
+* go over grid code
+* intro to pair programming project
 
 ##### Assignment for Monday
 * Read - [Web 2.0 Surveillance and Art](http://fuchs.uti.at/wp-content/uploads/Surveillance_NetWorks.pdf) - Christian Fuchs, 2012
