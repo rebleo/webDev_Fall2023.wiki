@@ -1,3 +1,11 @@
+#### Wednesday October 4
+* intro to net.art
+* go over grid code
+* intro to pair programming project
+
+##### Assignment for Tuesday 10/10
+* Be in contact with your partner about which artwork you are most interested in. Post a link here to the artwork itself to "claim" it. No two pairs can report on the same art work. 
+
 #### Monday October 2
 * review id + classes
 * flex / grid display
@@ -24,10 +32,3 @@ Do the following tuturial games:
   * [Flexbox Froggy](https://flexboxfroggy.com/)
   * [Grid Garden](https://cssgridgarden.com/)
 
-#### Wednesday October 4
-* intro to net.art
-* go over grid code
-* intro to pair programming project
-
-##### Assignment for Monday
-* Be in contact with your partner about which artwork you are most interested in. Post a link here to the artwork itself to "claim" it. No two pairs can report on the same art work. 
