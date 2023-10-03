@@ -4,7 +4,9 @@
 * intro to pair programming project
 
 ##### Assignment for Tuesday 10/10
-* Read: Web Work - a history of internet art-[print version](https://oldobjectsnewideas.com/_reading/greene_netart.pdf) + [online version](https://www.artforum.com/features/web-work-a-history-of-internet-art-2-162477/)- Rachel Greene, 2000
+* Read: 
+  * Web Work - a history of internet art-[print version](https://oldobjectsnewideas.com/_reading/greene_netart.pdf) + [online version](https://www.artforum.com/features/web-work-a-history-of-internet-art-2-162477/)- Rachel Greene, 2000
+  * [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html) - May 2020
 * Be in contact with your partner about which artwork you are most interested in. Post a link here to the artwork itself to "claim" it. No two pairs can report on the same art work. 
 
 #### Monday October 2
