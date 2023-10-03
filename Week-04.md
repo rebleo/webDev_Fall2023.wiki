@@ -6,7 +6,6 @@
   * Reese - ["this uninterrupted silence and the stillness of a painting can be very striking"](https://reeseanspaugh03.github.io/WoSWebsite/)
   * Checo - ["This Isn't John Berger"](https://checocadena.github.io/Berger1.html)
   * Christ - ["There, Everthing Belongs to the Same Visual Language"](https://0christ1.github.io/HW3/)
-  * Sophia
   * George - ["The images come to you, you do not go to them"](https://george-h12.github.io/WebDev4/) 
   * Jacie - ["I free myself for today and for ever from human immobility"](https://docs.google.com/document/d/1Pt2mLx9A26iwvpnGD0xWjgUGJt3JWAT-E3FTg1iClDA/edit?usp=sharing)
   * Sanjana - ["Perspective makes the eye the centre of the visible world."](https://mysterygirl18.github.io/hw3/index.html) 
@@ -27,3 +26,6 @@ Do the following tuturial games:
 
 #### Wednesday October 4
 * intro to net.art
+
+##### Assignment for Monday
+* Read - [Web 2.0 Surveillance and Art](http://fuchs.uti.at/wp-content/uploads/Surveillance_NetWorks.pdf) - Christian Fuchs, 2012
