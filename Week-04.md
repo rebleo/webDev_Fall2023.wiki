@@ -9,6 +9,8 @@
   * [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html) - Andrew Dickson, May 2020
 * Be in contact with your partner about which artwork you are most interested in. Post a link [here](https://github.com/rebleo/webDev_Fall2023/wiki/Week-05) to the artwork itself to "claim" it. No two pairs can report on the same art work. 
 
+***
+
 #### Monday October 2
 * review id + classes
 * flex / grid display
