@@ -1,4 +1,4 @@
-##### No class Monday October 9 🪶
+##### 🪶🪶🪶 No class Monday October 9 🪶🪶🪶
 #### Tuesday October 10
 * net.art studio. Pairs + artworks:
   * pair 1 - artwork title and link
