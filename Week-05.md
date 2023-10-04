@@ -2,7 +2,7 @@
 #### Tuesday October 10
 * net.art studio. Pairs + artworks:
   * Checo + Taneim
-  * George + Reese
+  * George + Reese - https://anthology.rhizome.org/the-revolving-internet
   * Baraka + Ian
   * Filippa + Sanjana  - https://anthology.rhizome.org/one-terabyte-of-kilobyte-age
   * Anna + Seunghwa - https://anthology.rhizome.org/intotime-com
