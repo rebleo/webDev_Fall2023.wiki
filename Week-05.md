@@ -5,7 +5,7 @@
   * George + Reese
   * Baraka + Ian
   * Filippa + Sanjana
-  * Anna + Seunghwa
+  * Anna + Seunghwa - https://anthology.rhizome.org/intotime-com
   * Christ + Jacie + Kaito
 #### Wednesday October 11
 * net.art studio
