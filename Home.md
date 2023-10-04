@@ -10,7 +10,7 @@ Welcome to the webDev_Fall2023 wiki!
   * Chaemin - [Class Site](https://killerwhalee.github.io/WebDev_NYUIDM/)
   * Ian - [Class Site](https://ianmccullough123.github.io/webDevel/)
   * Taneim - [Class Site](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/)
-  * Seunghwa
+  * Seunghwa - [Class Site](https://hugeswan.github.io/WebDevFall2023_NYU/Class_site/)
   * Baraka - [Class Site](https://barakakautsar.github.io/Intro-To-WebDev/index.html)
   * Filippa - [Class Site](https://filistr.github.io/)
   * Kaito - [Class Site](https://kaitouesugi25.github.io/)
