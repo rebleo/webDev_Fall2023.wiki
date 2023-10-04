@@ -26,7 +26,7 @@
   * Chaemin - ["by Anybody, for Their Own Purpose"](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment3/assignment3.html)
   * Ian - ["Seeing Comes Before Words"](https://ianmccullough123.github.io/webDevel/Week%203/index.html)
   * Taneim - [“THE IMAGES MAY BE LIKE WORDS, BUT THERE IS NO DIALOGUE YET. YOU CANNOT REPLY TO ME”](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-03-HW/index.html)
-  * Seunghwa
+  * Seunghwa - ["But I can demonstrate the silence"](https://hugeswan.github.io/WebDevFall2023_NYU/HW3/)
   * Baraka - ["I am an eye, a mechanical eye"](https://barakakautsar.github.io/Intro-To-WebDev/Week%204/index.html)
   * Filippa - ["You have been waiting impatiently for the camera to go in to examine details"](https://filistr.github.io/assignment03/index.html)
   * Kaito - ["Reproduction of Image John Berger"](https://kaitouesugi25.github.io/HW3/KaitoUesugiHW3.html)
