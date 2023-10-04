@@ -4,7 +4,7 @@
   * Checo + Taneim
   * George + Reese
   * Baraka + Ian
-  * Filippa + Sanjana
+  * Filippa + Sanjana  - https://anthology.rhizome.org/one-terabyte-of-kilobyte-age
   * Anna + Seunghwa - https://anthology.rhizome.org/intotime-com
   * Christ + Jacie + Kaito
 #### Wednesday October 11
