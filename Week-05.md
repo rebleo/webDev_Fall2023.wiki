@@ -1,7 +1,7 @@
 ##### 🪶🪶🪶 No class Monday October 9 🪶🪶🪶
 #### Tuesday October 10
 * net.art studio. Pairs + artworks:
-  * Checo + Taneim
+  * Checo + Taneim - Death Imitates Language https://deathimitateslanguage.harmvandendorpel.com/
   * George + Reese - https://anthology.rhizome.org/the-revolving-internet
   * Baraka + Ian
   * Filippa + Sanjana  - https://anthology.rhizome.org/one-terabyte-of-kilobyte-age
