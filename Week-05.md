@@ -7,6 +7,6 @@
   * Filippa + Sanjana  - https://anthology.rhizome.org/one-terabyte-of-kilobyte-age
   * Anna + Seunghwa - https://anthology.rhizome.org/intotime-com
   * Christ + Jacie + Kaito - https://anthology.rhizome.org/love
-  * Alicia + Chaemin
+  * Alicia + Chaemin - https://bookchin.net/projects/desktop-2/
 #### Wednesday October 11
 * net.art studio
