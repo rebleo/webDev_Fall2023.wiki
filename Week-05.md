@@ -3,7 +3,7 @@
 * net.art studio. Pairs + artworks:
   * Checo + Taneim - Death Imitates Language https://deathimitateslanguage.harmvandendorpel.com/
   * George + Reese - https://anthology.rhizome.org/the-revolving-internet
-  * Baraka + Ian
+  * Baraka + Ian - https://anthology.rhizome.org/aeda-web
   * Filippa + Sanjana  - https://anthology.rhizome.org/one-terabyte-of-kilobyte-age
   * Anna + Seunghwa - https://anthology.rhizome.org/intotime-com
   * Christ + Jacie + Kaito - https://anthology.rhizome.org/love
