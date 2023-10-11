@@ -1,4 +1,4 @@
-##### Monday October 16
+##### Monday October 16 (due to a prior obligation - we will end class ten minutes early today)
 pair programming net.art presentations:
   * 
 
