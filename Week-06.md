@@ -1,5 +1,6 @@
 ##### Monday October 16
-* pair programming net.art presentations
+pair programming net.art presentations:
+  * 
 
 ##### Wednesday October 18
 * pair programming net.art presentations, part ii if need be
