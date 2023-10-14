@@ -1,6 +1,6 @@
 ##### Monday October 16 (due to a prior obligation - we will end class ten minutes early today)
 pair programming net.art presentations:
-  * Chaemin + Alicia [Desktop](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment4/slides/assignment4_1.html)
+  * Chaemin + Alicia - [Desktop](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment4/slides/assignment4_1.html)
 
 ##### Wednesday October 18
 * pair programming net.art presentations, part ii if need be
