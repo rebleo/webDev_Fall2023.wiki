@@ -4,6 +4,7 @@ pair programming net.art presentations:
   * George + Reese - [Web](https://george-h12.github.io/theSlideShow/)
   * Taneim + Checo - [Web](https://bluetitanium.github.io/WebDevNetArtProject/index.html)
  * Filippa + Sanjana - [Website](https://mysterygirl18.github.io/net.art/slides/slide1.html) [Repo](https://github.com/MysteryGirl18/net.art/tree/main)
+  * Anna + Seunghwa - [Web](https://azheng9096.github.io/IDM-Web-Dev/week05/)
 
 ##### Wednesday October 18
 * pair programming net.art presentations, part ii if need be
