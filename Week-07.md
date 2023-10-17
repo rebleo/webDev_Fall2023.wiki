@@ -1,3 +1,6 @@
+##### Monday October 23
+* pair programming net.art presentations, part ii if need be
+* CSS animation
 * Respnsoe sites
   * Reese
   * Checo
