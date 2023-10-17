@@ -1,6 +1,4 @@
 ##### Wednesday October 18
-* pair programming net.art presentations, part ii if need be
-* CSS animation
 pair programming net.art presentations:
   * Chaemin + Alicia - [Desktop](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment4/slides/assignment4_1.html)
   * George + Reese - [Web](https://george-h12.github.io/theSlideShow/)
