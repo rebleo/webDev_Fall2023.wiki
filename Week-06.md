@@ -1,4 +1,6 @@
-##### Monday October 16 (due to a prior obligation - we will end class ten minutes early today)
+##### Wednesday October 18
+* pair programming net.art presentations, part ii if need be
+* CSS animation
 pair programming net.art presentations:
   * Chaemin + Alicia - [Desktop](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment4/slides/assignment4_1.html)
   * George + Reese - [Web](https://george-h12.github.io/theSlideShow/)
@@ -7,8 +9,6 @@ pair programming net.art presentations:
   * Anna + Seunghwa - [Web](https://azheng9096.github.io/IDM-Web-Dev/week05/)
   * Ian + Baraka- [Ada Web](https://ianmccullough123.github.io/adaWeb/index.html)
 
-##### Wednesday October 18
-* pair programming net.art presentations, part ii if need be
-* CSS animation
+
 
 TBD assignment --  Read - [Web 2.0 Surveillance and Art](http://fuchs.uti.at/wp-content/uploads/Surveillance_NetWorks.pdf) - Christian Fuchs, 2012
