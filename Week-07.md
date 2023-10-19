@@ -1,12 +1,12 @@
 ##### Monday October 23
-* pair programming net.art presentations, part ii if need be
+* pair programming net.art presentations, part ii 
 * What is Web 2.0?
 * CSS animation
 
 ##### Wednesday October 25
 * Discuss web 2.0 sites
 * intro to JavaScript
-* Web 2.0 + CSS Animation Response sites
+* Web 2.0 + Response sites
   * Reese
   * Checo
   * Christ
