@@ -17,7 +17,7 @@
   * Alicia
   * Chaemin
   * Ian
-  * Taneim
+  * Taneim [Website](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-06-HW/index.html)
   * Seunghwa
   * Baraka
   * Filippa
