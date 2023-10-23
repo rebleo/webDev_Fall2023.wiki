@@ -1,4 +1,4 @@
-#### Monday November 20
+#### Monday November 27
 *
 
-#### Monday November 22 -  no class thxgiving
+#### Monday November 29
