@@ -10,7 +10,6 @@
   * Reese
   * Checo
   * Christ
-  * Sophia
   * George
   * Jacie
   * Sanjana
