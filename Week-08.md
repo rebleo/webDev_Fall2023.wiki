@@ -1,4 +1,10 @@
 #### Monday October 30
+* Guest Lecturer: Bomani Oseni McClendon
+
+
+
+
+#### Monday November 1
 * Discuss web 2.0 // social response sites:
   * Reese
   * Checo
@@ -15,5 +21,3 @@
   * Filippa
   * Kaito
   * Anna - [Website](https://azheng9096.github.io/IDM-Web-Dev/week07/)
-
-#### Monday November 1
