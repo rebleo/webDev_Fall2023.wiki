@@ -6,9 +6,11 @@
 
 #### Monday November 1
 * Re-intro to JavaScript
-* What is the DOM?
+* [What is the DOM?
 
 ##### Assignment for Monday:
+* Read: 
+  * [What is the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
 * Discuss web 2.0 // social response sites:
   * Reese
   * Checo
