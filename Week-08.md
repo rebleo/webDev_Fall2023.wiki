@@ -5,6 +5,7 @@
 
 
 #### Monday November 1
+* Re-intro to JavaScript
 * Discuss web 2.0 // social response sites:
   * Reese
   * Checo
