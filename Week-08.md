@@ -6,6 +6,9 @@
 
 #### Monday November 1
 * Re-intro to JavaScript
+* What is the DOM?
+
+##### Assignment for Monday:
 * Discuss web 2.0 // social response sites:
   * Reese
   * Checo
