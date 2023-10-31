@@ -11,6 +11,7 @@
 ##### Assignment for Monday:
 * Read: 
   * [What is the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
+  * [The Document Object Model](https://eloquentjavascript.net/14_dom.html)
 * Create a website using Native JS in the DOM to reflect on all Web 2.0
 * web 2.0 // social response sites:
   * Reese
