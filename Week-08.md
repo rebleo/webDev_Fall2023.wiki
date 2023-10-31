@@ -18,6 +18,6 @@
   * Taneim [Website](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-06-HW/index.html)
   * Seunghwa
   * Baraka - [Website](https://barakakautsar.github.io/Intro-To-WebDev/Week%207/index.html)
-  * Filippa - [Website] https://filistr.github.io/assignment05/index.html
+  * Filippa - [Website](https://filistr.github.io/assignment05/index.html)
   * Kaito
   * Anna - [Website](https://azheng9096.github.io/IDM-Web-Dev/week07/)
