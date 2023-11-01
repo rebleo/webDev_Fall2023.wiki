@@ -12,6 +12,7 @@
 * Read: 
   * [What is the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
   * [The Document Object Model](https://eloquentjavascript.net/14_dom.html)
+  * [style object](https://javascript.plainenglish.io/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de)
 * Create a website using Native JS in the DOM to reflect on all Web 2.0
 * web 2.0 // social response sites:
   * Reese
