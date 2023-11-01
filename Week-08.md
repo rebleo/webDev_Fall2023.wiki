@@ -6,7 +6,7 @@
 
 #### Monday November 1
 * Re-intro to JavaScript
-* [What is the DOM?
+* What is the DOM?
 
 ##### Assignment for Monday:
 * Read: 
