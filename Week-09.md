@@ -1,8 +1,8 @@
 #### Monday November 6
 * Discuss Web 2.0 responses
 * Native JS - let's make a list
-  * Code studio - in groups let's make the list code go further. 
+  * Code studio - in groups let's make the [list code from class](https://github.com/rebleo/webDev_Fall2023/tree/main/week09/code) go further. 
 
 #### Monday November 8
-* Code Studio
+* Code Studio - continue on your list!
 * Intro to the Medium is the Message
