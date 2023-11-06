@@ -6,3 +6,6 @@
 #### Monday November 8
 * Code Studio - continue on your list!
 * Intro to the Medium is the Message
+
+##### Assignment:
+* Read - [The Medium is the Massage](https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
