@@ -18,7 +18,7 @@
   * Reese
   * Checo
   * Christ
-  * George
+  * George [Website](https://george-h12.github.io/WebDevWeek8/)
   * Jacie
   * Sanjana
   * Alicia
