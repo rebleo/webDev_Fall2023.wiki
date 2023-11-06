@@ -16,15 +16,15 @@
 * Create a website using Native JS in the DOM to reflect on all Web 2.0
 * web 2.0 // social response sites:
   * Reese
-  * Checo [Website](https://checocadena.github.io/Tree.html)
+  * Checo - [Website](https://checocadena.github.io/Tree.html)
   * Christ
-  * George [Website](https://george-h12.github.io/WebDevWeek8/)
+  * George - [Website](https://george-h12.github.io/WebDevWeek8/)
   * Jacie
   * Sanjana
-  * Alicia [Website](https://alicia118.github.io/web2.0_webDev/web.html)
+  * Alicia - [Website](https://alicia118.github.io/web2.0_webDev/web.html)
   * Chaemin
-  * Ian
-  * Taneim [Website](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-06-HW/index.html)
+  * Ian - [Website](https://ianmccullough123.github.io/webDevel/)
+  * Taneim - [Website](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-06-HW/index.html)
   * Seunghwa
   * Baraka - [Website](https://barakakautsar.github.io/Intro-To-WebDev/Week%207/index.html)
   * Filippa - [Website](https://filistr.github.io/assignment05/index.html)
