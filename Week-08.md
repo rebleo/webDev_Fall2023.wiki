@@ -21,7 +21,7 @@
   * George [Website](https://george-h12.github.io/WebDevWeek8/)
   * Jacie
   * Sanjana
-  * Alicia
+  * Alicia [Website](https://alicia118.github.io/web2.0_webDev/web.html)
   * Chaemin
   * Ian
   * Taneim [Website](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-06-HW/index.html)
