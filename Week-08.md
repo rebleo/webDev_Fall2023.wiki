@@ -16,7 +16,7 @@
 * Create a website using Native JS in the DOM to reflect on all Web 2.0
 * web 2.0 // social response sites:
   * Reese
-  * Checo
+  * Checo [Website](https://checocadena.github.io/Tree.html)
   * Christ
   * George [Website](https://george-h12.github.io/WebDevWeek8/)
   * Jacie
