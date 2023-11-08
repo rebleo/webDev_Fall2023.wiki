@@ -22,7 +22,7 @@
   * Jacie
   * Sanjana - [Website](https://mysterygirl18.github.io/hw5/index.html)
   * Alicia - [Website](https://alicia118.github.io/web2.0_webDev/web.html)
-  * Chaemin
+  * Chaemin - [Website](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment5/assignment5.html)
   * Ian - [Website](https://ianmccullough123.github.io/webDevel/)
   * Taneim - [Website](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-06-HW/index.html)
   * Seunghwa
