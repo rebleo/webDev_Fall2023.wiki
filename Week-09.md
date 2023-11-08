@@ -10,7 +10,7 @@
   * two
   * [Filippa](https://filistr.github.io/inclass/index.html)
   * [Anna](https://github.com/azheng9096/IDM-Web-Dev/tree/main/week08)
-  * [Alicia] (https://alicia118.github.io/webDevWeek9/index.html)
+  * [Alicia](https://alicia118.github.io/webDevWeek9/index.html)
 
   
 * Intro to the Medium is the Message
