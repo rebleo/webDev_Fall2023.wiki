@@ -15,3 +15,4 @@
 
 ##### Assignment:
 * Read - [The Medium is the Massage](https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
+* Create a website response to the assignment
