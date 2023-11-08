@@ -13,6 +13,7 @@
   * [Alicia](https://alicia118.github.io/webDevWeek9/index.html)
   * [Baraka](https://barakakautsar.github.io/Intro-To-WebDev/List/index.html)
   * [Taneim](https://github.com/BlueTitanium/week9classwork)
+  * [Checo](https://checocadena.github.io/List.html)
 
   
 * Intro to the Medium is the Message
