@@ -6,7 +6,7 @@
 #### Monday November 8
 * Code Studio - continue on your list:
 * Links to list code:
-  * one
+  * [Ian](https://ianmccullough123.github.io/webDevel/)
   * two
   * [Filippa](https://filistr.github.io/inclass/index.html)
   * [Anna](https://azheng9096.github.io/IDM-Web-Dev/week08/)
