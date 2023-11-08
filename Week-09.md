@@ -15,7 +15,8 @@
   * [Taneim](https://bluetitanium.github.io/week9classwork/) [code](https://github.com/BlueTitanium/week9classwork)
   * [Checo](https://checocadena.github.io/List.html)
   * [Sanjana](https://mysterygirl18.github.io/class_exercise/index.html)
-
+  * [Seunghwa](https://hugeswan.github.io/WebDevFall2023_NYU/HW9/)
+ 
 
   
 * Intro to the Medium is the Message
