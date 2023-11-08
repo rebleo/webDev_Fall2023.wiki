@@ -12,6 +12,7 @@
   * [Anna](https://github.com/azheng9096/IDM-Web-Dev/tree/main/week08)
   * [Alicia](https://alicia118.github.io/webDevWeek9/index.html)
   * [Baraka](https://barakakautsar.github.io/Intro-To-WebDev/List/index.html)
+  * [Taneim](https://github.com/BlueTitanium/week9classwork)
 
   
 * Intro to the Medium is the Message
