@@ -14,6 +14,8 @@
   * [Baraka](https://barakakautsar.github.io/Intro-To-WebDev/List/index.html)
   * [Taneim](https://bluetitanium.github.io/week9classwork/) [code](https://github.com/BlueTitanium/week9classwork)
   * [Checo](https://checocadena.github.io/List.html)
+  * [Sanjana](https://mysterygirl18.github.io/class_exercise/index.html)
+
 
   
 * Intro to the Medium is the Message
