@@ -7,3 +7,4 @@
   * [Excavating AI](https://excavating.ai/)
 
 #### Wednesday November 15
+* data assignment studio + check in
