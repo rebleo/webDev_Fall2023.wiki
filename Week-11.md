@@ -1,5 +1,5 @@
 #### Monday November 20
-* working with data conversation
+* data website critique // conversation
 
 
 #### Wednesday -- Thxgiving no class
