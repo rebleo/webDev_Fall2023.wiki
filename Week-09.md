@@ -16,6 +16,7 @@
   * [Checo](https://checocadena.github.io/List.html)
   * [Sanjana](https://mysterygirl18.github.io/class_exercise/index.html)
   * [Seunghwa](https://hugeswan.github.io/WebDevFall2023_NYU/HW9/)
+  * [Chaemin](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment6/assignment6.html)
  
 
   
