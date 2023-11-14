@@ -1,7 +1,8 @@
 #### Monday November 13
 * discuss McLuhan responses
 * on data sets // APIs in the browser
-* on data sets // APIs w/ [node.js](https://nodejs.org/en)
+* on data sets // APIs 
+* (if time) [node.js](https://nodejs.org/en)
 
 ##### Assignment
 * Read:
