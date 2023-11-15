@@ -7,6 +7,7 @@
    * [Sanjana](https://mysterygirl18.github.io/hw6/index.html)
    * [Ian](https://ianmccullough123.github.io/webDevel/Week%209/index.html)
    * [Reese](https://reeseanspaugh03.github.io/MediumWebsite/)
+   * [Chaemin](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment7/assignment7.html)
 * on data sets // APIs in the browser
 * on data sets // APIs 
 * (if time) [node.js](https://nodejs.org/en)
