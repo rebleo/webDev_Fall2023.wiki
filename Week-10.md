@@ -16,6 +16,9 @@
 * (if time) [node.js](https://nodejs.org/en)
 
 ##### Assignment
+Using our in class code, create a website using some data set. 
+* some data: 
+  *[Corpora project](https://github.com/dariusk/corpora/tree/master/data)
 * inspo:
   * [Why CS needs feminism](https://data-feminism.mitpress.mit.edu/pub/frfa9szd/release/3)
   * [Excavating AI](https://excavating.ai/)
