@@ -23,5 +23,5 @@
 * Intro to the Medium is the Message
 
 ##### Assignment:
-* Read - [The Medium is the Massage](https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
+* Read - [The Medium is the Massage](https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan, 1967
 * Using native javascript create a website response to the assignment
