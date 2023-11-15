@@ -1,6 +1,7 @@
 #### Monday November 13
 * discuss McLuhan responses
    * [Anna](https://azheng9096.github.io/IDM-Web-Dev/week09/)
+   * [Taneim](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-09-HW/index.html)
 * on data sets // APIs in the browser
 * on data sets // APIs 
 * (if time) [node.js](https://nodejs.org/en)
