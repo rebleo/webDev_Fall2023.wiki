@@ -7,7 +7,7 @@
 ***
 
 #### Monday December 11
-* No class - work on your project
+* TBD
 
 #### Wednesday December 13
 * Final project presentations
