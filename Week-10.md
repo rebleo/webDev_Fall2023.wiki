@@ -10,6 +10,7 @@
    * [Chaemin](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment7/assignment7.html)
    * [Seunghwa](https://hugeswan.github.io/WebDevFall2023_NYU/HW10/)
    * [Filippa](https://filistr.github.io/assignment06/)
+   * [Christ](https://0christ1.github.io/hw6)
 
 * on data sets // APIs in the browser
 * on data sets // APIs 
