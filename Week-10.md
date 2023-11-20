@@ -19,12 +19,13 @@
 ##### Assignment
 Using our in class code, create a website using some data set. 
 * some data: 
-  *[Corpora project](https://github.com/dariusk/corpora/tree/master/data)
+  * [Corpora project](https://github.com/dariusk/corpora/tree/master/data)
 * inspo:
   * [Why CS needs feminism](https://data-feminism.mitpress.mit.edu/pub/frfa9szd/release/3)
   * [Excavating AI](https://excavating.ai/)
   * [Stupid hackathon](https://stupidhackathon.com/)
   * [Library of missing data sets](https://mimionuoha.com/the-library-of-missing-datasets)
+  * [project gutenberg](https://www.gutenberg.org/)
 
 #### Wednesday November 15
 * data assignment due
