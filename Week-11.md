@@ -2,6 +2,7 @@
 * finish looking at McLuhan response sites
 * data website critique // conversation
    * [Anna](https://azheng9096.github.io/IDM-Web-Dev/week10/)
+   * [Taneim](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Week-10-HW/index.html)
 * Intro to the final project
 
 ##### Assignment for Monday 27th
