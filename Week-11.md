@@ -7,7 +7,7 @@
    * [Ian](https://ianmccullough123.github.io/webDevel/)
    * [Reese](https://reeseanspaugh03.github.io/DataCode/)
    * [Christ](https://0christ1.github.io/Hw7)
-   * [George] (https://george-h12.github.io/webDev-wk11/)
+   * [George](https://george-h12.github.io/webDev-wk11/)
 
 /index.html
 * Intro to the final project
