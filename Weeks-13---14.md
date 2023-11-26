@@ -14,7 +14,7 @@
 
 ***
 
-#### Post a link to your links below:
+#### Post your links below:
 
 | Class Participant | Proposal |Prototype | Final Documentation 
 | :---------------- | :------: | :------:  | :----: |
