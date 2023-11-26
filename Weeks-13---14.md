@@ -20,7 +20,7 @@
 | :---------------- | :------: | :------:  | :----: |
 | Christ  |   yr link here  | yr nxt link here ||
 | Reese |   yr link here   | yr nxt link here ||
-|  Checo   | yr link here    | yr nxt link here||
+| Checo   | yr link here    | yr nxt link here||
 | George  |  yr link here   | yr nxt link here ||
 | Jacie |  yr link here   | yr nxt link here ||
 | Sanjana  |  yr link here   | yr nxt link here ||
@@ -30,7 +30,7 @@
 | Taneim |  yr link here   | yr nxt link here ||
 | Seunghwa  |  yr link here   | yr nxt link here ||
 | Baraka |  yr link here   | yr nxt link here ||
-| Filippa  |  yr link here   | yr nxt link here ||
+| Filippa  |  [ my great proposal](https://docs.google.com/presentation/d/1vcHG30aKR70UfxSp575ihVsFv7ycgAjVT1AKZf4Zbx0/edit#slide=id.g29f16caaf86_0_32)   | yr nxt link here ||
 | Kaito  |  yr link here   | yr nxt link here ||
 | Anna |  yr link here   | yr nxt link here ||
 
