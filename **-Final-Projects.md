@@ -1,5 +1,4 @@
-#### you will post links to your final site below 
-##### Due Friday December 15th by 11:59pm
+##### FINAL PROJECTS Due Friday December 15th by 11:59pm
 #### Class participants' finals:
   * Christ 
   * Reese
