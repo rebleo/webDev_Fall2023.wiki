@@ -18,7 +18,19 @@
 
 | Class Participant | Proposal |Prototype | Final Documentation 
 | :---------------- | :------: | :------:  | :----: |
-| yr name here |   yr link here  | yr nxt link here ||
-| yr name here |   yr link here   | yr nxt link here ||
-|  yr name here  | yr link here    | yr nxt link here||
-| yr name here |  yr link here   | yr nxt link here ||
+| Christ  |   yr link here  | yr nxt link here ||
+| Reese |   yr link here   | yr nxt link here ||
+|  Checo   | yr link here    | yr nxt link here||
+| George  |  yr link here   | yr nxt link here ||
+| Jacie |  yr link here   | yr nxt link here ||
+| Sanjana  |  yr link here   | yr nxt link here ||
+| Alicia  |  yr link here   | yr nxt link here ||
+| Chaemin  |  yr link here   | yr nxt link here ||
+| Ian  |  yr link here   | yr nxt link here ||
+| Taneim |  yr link here   | yr nxt link here ||
+| Seunghwa  |  yr link here   | yr nxt link here ||
+| Baraka |  yr link here   | yr nxt link here ||
+| Filippa  |  yr link here   | yr nxt link here ||
+| Kaito  |  yr link here   | yr nxt link here ||
+| Anna |  yr link here   | yr nxt link here ||
+
