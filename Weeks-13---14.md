@@ -6,14 +6,6 @@
 
 ***
 
-#### Monday December 11
-* TBD
-
-#### Wednesday December 13
-* Final project presentations
-
-***
-
 #### Post your links below:
 
 | Class Participant | Proposal |Prototype | Final Documentation 
@@ -33,4 +25,12 @@
 | Filippa  |  [ my great proposal](https://docs.google.com/presentation/d/1vcHG30aKR70UfxSp575ihVsFv7ycgAjVT1AKZf4Zbx0/edit#slide=id.g29f16caaf86_0_32)   | yr nxt link here ||
 | Kaito  |  yr link here   | yr nxt link here ||
 | Anna |  yr link here   | yr nxt link here ||
+
+***
+
+#### Monday December 11
+* TBD
+
+#### Wednesday December 13
+* Final project presentations
 
