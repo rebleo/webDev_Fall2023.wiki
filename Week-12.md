@@ -2,4 +2,4 @@
 * Final project proposals
 * [Filippa](https://docs.google.com/presentation/d/1vcHG30aKR70UfxSp575ihVsFv7ycgAjVT1AKZf4Zbx0/edit#slide=id.g29f16caaf86_0_32)
 
-#### Monday November 29
+#### Wednesday November 29
