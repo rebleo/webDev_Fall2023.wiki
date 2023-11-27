@@ -16,7 +16,7 @@
 | George  | [Project Proposal](https://docs.google.com/presentation/d/1uAsCVCiLkek5uooZFrIP5xUZxxicmlZlvsGd8Gc_BDU/edit?usp=sharing)   | yr nxt link here ||
 | Jacie |  yr link here   | yr nxt link here ||
 | Sanjana  |  yr link here   | yr nxt link here ||
-| Alicia  |  yr link here   | yr nxt link here ||
+| Alicia  |  [Project Proposal](https://docs.google.com/presentation/d/1DMcRK_tAQgXsD79Fr3Dd588LWLJoOWokyN0DSVuhz6Y/edit?usp=sharing)   | yr nxt link here ||
 | Chaemin  |  yr link here   | yr nxt link here ||
 | Ian  |  yr link here   | yr nxt link here ||
 | Taneim |  yr link here   | yr nxt link here ||
