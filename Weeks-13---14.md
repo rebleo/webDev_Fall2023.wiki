@@ -23,7 +23,7 @@
 | Seunghwa  |  [Project Proposal](https://www.figma.com/proto/WDEBJgdCsTBFLTDG2slTG5/NYU?page-id=39%3A2&type=design&node-id=41-25&viewport=1817%2C367%2C0.3&t=MIf8vgu91iKf2hPn-1&scaling=contain&mode=design)   | yr nxt link here ||
 | Baraka |  [Project Proposal](https://www.figma.com/proto/dtAByKE7jH5oR2V4bRqxs6/Intro-to-Web-Dev?page-id=56%3A2&type=design&node-id=56-3&viewport=-1427%2C363%2C0.21&t=E5VT30kdsw66c9K6-1&scaling=contain&mode=design)   | yr nxt link here ||
 | Filippa  |  [my great proposal](https://docs.google.com/presentation/d/1vcHG30aKR70UfxSp575ihVsFv7ycgAjVT1AKZf4Zbx0/edit#slide=id.g29f16caaf86_0_32)   | yr nxt link here ||
-| Kaito  |  [Project Proposal] (https://docs.google.com/presentation/d/11rW_LTRq_PUPVJkCxeddjiwD044W-sHP7ql7aFqowUI/edit?usp=sharing)   | yr nxt link here ||
+| Kaito  |  [Project Proposal](https://docs.google.com/presentation/d/11rW_LTRq_PUPVJkCxeddjiwD044W-sHP7ql7aFqowUI/edit?usp=sharing)   | yr nxt link here ||
 | Anna |  yr link here   | yr nxt link here ||
 
 ***
