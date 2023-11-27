@@ -9,6 +9,7 @@ Final project proposals:
   * [Anna](https://docs.google.com/presentation/d/1pyCa86MDF6IKO33zNFT6D_skcQMQTykO6QE3uUcosE4/edit?usp=sharing)
   * [Alicia](https://docs.google.com/presentation/d/1DMcRK_tAQgXsD79Fr3Dd588LWLJoOWokyN0DSVuhz6Y/edit?usp=sharing)
   * [Taneim](https://docs.google.com/presentation/d/1Eut5B8KPZqShOCCJA2qhdU4f4eqDu3vCkTxw02Et8Ec/edit?usp=sharing)
+  * [Baraka](https://www.figma.com/proto/dtAByKE7jH5oR2V4bRqxs6/Intro-to-Web-Dev?page-id=56%3A2&type=design&node-id=56-3&viewport=-727%2C308%2C0.27&t=AjBkBNzqcGd1R9zy-1&scaling=contain&mode=design)
 
 #### Wednesday November 29
 * Final project studio day
