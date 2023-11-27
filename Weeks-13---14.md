@@ -12,7 +12,7 @@
 | :---------------- | :------: | :------:  | :----: |
 | Christ  |   [Final Proposal](https://docs.google.com/presentation/d/1R7NhkC9zTaEiqTD1FFLsf7URx7XLqGLygUVeN5r-eXA/edit?usp=sharing)  | yr nxt link here ||
 | Reese |   [Final Proposal](https://docs.google.com/presentation/d/1txZjlQyxsoa5EwRHYrwNtKmLqRgdITWtnFR6ga-A1Ls/edit?usp=sharing) | yr nxt link here ||
-| Checo   | yr link here    | yr nxt link here||
+| Checo   | (https://docs.google.com/presentation/d/1yzj1FbFL1j8xMqJubiW6TJhBwcg1pkzu1pKj38K4Ld0/edit?usp=sharing)   | yr nxt link here||
 | George  | [Project Proposal](https://docs.google.com/presentation/d/1uAsCVCiLkek5uooZFrIP5xUZxxicmlZlvsGd8Gc_BDU/edit?usp=sharing)   | yr nxt link here ||
 | Jacie |  yr link here   | yr nxt link here ||
 | Sanjana  |  yr link here   | yr nxt link here ||
