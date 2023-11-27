@@ -6,6 +6,7 @@ Final project proposals:
   * [Christ](https://docs.google.com/presentation/d/1R7NhkC9zTaEiqTD1FFLsf7URx7XLqGLygUVeN5r-eXA/edit?usp=sharing)
   * [Seunghwa](https://www.figma.com/proto/WDEBJgdCsTBFLTDG2slTG5/NYU?page-id=39%3A2&type=design&node-id=41-25&viewport=1817%2C367%2C0.3&t=MIf8vgu91iKf2hPn-1&scaling=contain&mode=design)
   * [Reese](https://docs.google.com/presentation/d/1txZjlQyxsoa5EwRHYrwNtKmLqRgdITWtnFR6ga-A1Ls/edit?usp=sharing)
+  * [Anna](https://docs.google.com/presentation/d/1pyCa86MDF6IKO33zNFT6D_skcQMQTykO6QE3uUcosE4/edit?usp=sharing)
 
 #### Wednesday November 29
 * Final project studio day
