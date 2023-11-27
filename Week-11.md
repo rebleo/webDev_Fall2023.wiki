@@ -8,6 +8,8 @@
    * [Reese](https://reeseanspaugh03.github.io/DataCode/)
    * [Christ](https://0christ1.github.io/Hw7)
    * [George](https://george-h12.github.io/webDev-wk11/)
+   * [Checo](https://checocadena.github.io/Data.html)
+
 
 /index.html
 * Intro to the final project
