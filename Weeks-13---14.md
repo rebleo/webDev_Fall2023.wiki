@@ -13,7 +13,7 @@
 | Christ  |   yr link here  | yr nxt link here ||
 | Reese |   yr link here   | yr nxt link here ||
 | Checo   | yr link here    | yr nxt link here||
-| George  |  [Project Proposal](https://docs.google.com/presentation/d/1uAsCVCiLkek5uooZFrIP5xUZxxicmlZlvsGd8Gc_BDU/edit?usp=sharing)   | yr nxt link here ||
+| George  | [Project Proposal](https://docs.google.com/presentation/d/1uAsCVCiLkek5uooZFrIP5xUZxxicmlZlvsGd8Gc_BDU/edit?usp=sharing)   | yr nxt link here ||
 | Jacie |  yr link here   | yr nxt link here ||
 | Sanjana  |  yr link here   | yr nxt link here ||
 | Alicia  |  yr link here   | yr nxt link here ||
