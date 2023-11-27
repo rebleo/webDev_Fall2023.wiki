@@ -16,13 +16,13 @@
 | George  | [Project Proposal](https://docs.google.com/presentation/d/1uAsCVCiLkek5uooZFrIP5xUZxxicmlZlvsGd8Gc_BDU/edit?usp=sharing)   | yr nxt link here ||
 | Jacie |  yr link here   | yr nxt link here ||
 | Sanjana  |  yr link here   | yr nxt link here ||
-| Alicia  |  [Project Proposal](https://docs.google.com/presentation/d/1DMcRK_tAQgXsD79Fr3Dd588LWLJoOWokyN0DSVuhz6Y/edit?usp=sharing)   | yr nxt link here ||
+| Alicia  |  yr link here   | yr nxt link here ||
 | Chaemin  |  yr link here   | yr nxt link here ||
 | Ian  |  yr link here   | yr nxt link here ||
 | Taneim |  yr link here   | yr nxt link here ||
 | Seunghwa  |  yr link here   | yr nxt link here ||
 | Baraka |  [Project Proposal](https://www.figma.com/proto/dtAByKE7jH5oR2V4bRqxs6/Intro-to-Web-Dev?page-id=56%3A2&type=design&node-id=56-3&viewport=-1427%2C363%2C0.21&t=E5VT30kdsw66c9K6-1&scaling=contain&mode=design)   | yr nxt link here ||
-| Filippa  |  [ my great proposal](https://docs.google.com/presentation/d/1vcHG30aKR70UfxSp575ihVsFv7ycgAjVT1AKZf4Zbx0/edit#slide=id.g29f16caaf86_0_32)   | yr nxt link here ||
+| Filippa  |  [my great proposal](https://docs.google.com/presentation/d/1vcHG30aKR70UfxSp575ihVsFv7ycgAjVT1AKZf4Zbx0/edit#slide=id.g29f16caaf86_0_32)   | yr nxt link here ||
 | Kaito  |  yr link here   | yr nxt link here ||
 | Anna |  yr link here   | yr nxt link here ||
 
