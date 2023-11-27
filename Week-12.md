@@ -8,6 +8,7 @@ Final project proposals:
   * [Reese](https://docs.google.com/presentation/d/1txZjlQyxsoa5EwRHYrwNtKmLqRgdITWtnFR6ga-A1Ls/edit?usp=sharing)
   * [Anna](https://docs.google.com/presentation/d/1pyCa86MDF6IKO33zNFT6D_skcQMQTykO6QE3uUcosE4/edit?usp=sharing)
   * [Alicia](https://docs.google.com/presentation/d/1DMcRK_tAQgXsD79Fr3Dd588LWLJoOWokyN0DSVuhz6Y/edit?usp=sharing)
+  * [Taneim](https://docs.google.com/presentation/d/1Eut5B8KPZqShOCCJA2qhdU4f4eqDu3vCkTxw02Et8Ec/edit?usp=sharing)
 
 #### Wednesday November 29
 * Final project studio day
