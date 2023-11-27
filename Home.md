@@ -2,7 +2,7 @@ Welcome to the webDev_Fall2023 wiki!
 #### Class participants' sites:
   * Christ - [Class Site](https://0christ1.github.io)
   * Reese - [Class Site](https://reeseanspaugh03.github.io/)
-  * Checo - [Class Site](https://checocadena.github.io/landing)
+  * Checo - [Class Site](https://checocadena.github.io)
   * George - [Class Site](https://george-h12.github.io/myWebDevSite/)
   * Jacie
   * Sanjana - [My Class Site](https://mysterygirl18.github.io/)
