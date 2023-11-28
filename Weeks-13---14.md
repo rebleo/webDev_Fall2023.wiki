@@ -15,7 +15,7 @@
 | Checo   | [Project Proposal](https://docs.google.com/presentation/d/1yzj1FbFL1j8xMqJubiW6TJhBwcg1pkzu1pKj38K4Ld0/edit?usp=sharing)   | yr nxt link here||
 | George  | [Project Proposal](https://docs.google.com/presentation/d/1uAsCVCiLkek5uooZFrIP5xUZxxicmlZlvsGd8Gc_BDU/edit?usp=sharing)   | yr nxt link here ||
 | Jacie |  yr link here   | yr nxt link here ||
-| Sanjana  |  https://docs.google.com/presentation/d/1s6UNJHWusCPvmmHjpA4KDZyisZEA76jG4RjJV6FTVwA/edit?usp=sharing   | yr nxt link here ||
+| Sanjana  |  [Project Proposal](https://docs.google.com/presentation/d/1s6UNJHWusCPvmmHjpA4KDZyisZEA76jG4RjJV6FTVwA/edit?usp=sharing)   | yr nxt link here ||
 | Alicia  |  [Project Proposal](https://docs.google.com/presentation/d/1DMcRK_tAQgXsD79Fr3Dd588LWLJoOWokyN0DSVuhz6Y/edit?usp=sharing)   | yr nxt link here ||
 | Chaemin  |  yr link here   | yr nxt link here ||
 | Ian  |  [Iam331 Proposal](https://ianmccullough123.github.io/webDevel/Week%2011/index.html)   | yr nxt link here ||
