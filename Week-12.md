@@ -12,6 +12,7 @@ Final project proposals:
   * [Baraka](https://www.figma.com/proto/dtAByKE7jH5oR2V4bRqxs6/Intro-to-Web-Dev?page-id=56%3A2&type=design&node-id=56-3&viewport=-727%2C308%2C0.27&t=AjBkBNzqcGd1R9zy-1&scaling=contain&mode=design)
   * [Ian](https://ianmccullough123.github.io/webDevel/)
   * [Checo](https://docs.google.com/presentation/d/1yzj1FbFL1j8xMqJubiW6TJhBwcg1pkzu1pKj38K4Ld0/edit?usp=sharing)
+  * [Sanjana](https://docs.google.com/presentation/d/1s6UNJHWusCPvmmHjpA4KDZyisZEA76jG4RjJV6FTVwA/edit?usp=sharing)
 
 #### Wednesday November 29
 * Final project studio day
