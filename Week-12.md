@@ -17,3 +17,5 @@ Final project proposals:
 
 #### Wednesday November 29
 * Final project studio day
+##### Assignment:
+Prototypes due in class on Wednesday 12/6. Come to class prepare to user test your + your classmates' projects.
