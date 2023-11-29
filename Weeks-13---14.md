@@ -17,7 +17,7 @@
 | Jacie |  yr link here   | yr nxt link here ||
 | Sanjana  |  [Project Proposal](https://docs.google.com/presentation/d/1s6UNJHWusCPvmmHjpA4KDZyisZEA76jG4RjJV6FTVwA/edit?usp=sharing)   | yr nxt link here ||
 | Alicia  |  [Project Proposal](https://docs.google.com/presentation/d/1DMcRK_tAQgXsD79Fr3Dd588LWLJoOWokyN0DSVuhz6Y/edit?usp=sharing)   | yr nxt link here ||
-| Chaemin  |  yr link here   | yr nxt link here ||
+| Chaemin  |  [Project Proposal](https://docs.google.com/presentation/d/16hVtBN8i35ZNVTpR9bbHGlOWl85SstRIKGvYW2_s1sY/edit?usp=sharing)   | yr nxt link here ||
 | Ian  |  [Iam331 Proposal](https://ianmccullough123.github.io/webDevel/Week%2011/index.html)   | yr nxt link here ||
 | Taneim |  [Project Proposal](https://docs.google.com/presentation/d/1Eut5B8KPZqShOCCJA2qhdU4f4eqDu3vCkTxw02Et8Ec/edit?usp=sharing)   | yr nxt link here ||
 | Seunghwa  |  [Project Proposal](https://www.figma.com/proto/WDEBJgdCsTBFLTDG2slTG5/NYU?page-id=39%3A2&type=design&node-id=41-25&viewport=1817%2C367%2C0.3&t=MIf8vgu91iKf2hPn-1&scaling=contain&mode=design)   | yr nxt link here ||
