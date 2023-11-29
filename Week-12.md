@@ -13,6 +13,7 @@ Final project proposals:
   * [Ian](https://ianmccullough123.github.io/webDevel/)
   * [Checo](https://docs.google.com/presentation/d/1yzj1FbFL1j8xMqJubiW6TJhBwcg1pkzu1pKj38K4Ld0/edit?usp=sharing)
   * [Sanjana](https://docs.google.com/presentation/d/1s6UNJHWusCPvmmHjpA4KDZyisZEA76jG4RjJV6FTVwA/edit?usp=sharing)
+  * [Chaemin](https://docs.google.com/presentation/d/16hVtBN8i35ZNVTpR9bbHGlOWl85SstRIKGvYW2_s1sY/edit?usp=sharing)
 
 #### Wednesday November 29
 * Final project studio day
