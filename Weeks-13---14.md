@@ -1,5 +1,7 @@
 #### Monday December 4
 * No class - work on your project
+##### Assignment:
+Prototypes due in class on Wednesday. Come to class prepare to user test your + your classmates' projects.
 
 #### Wednesday December 6
 * User Testing
