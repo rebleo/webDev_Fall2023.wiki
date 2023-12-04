@@ -32,7 +32,7 @@ Prototypes due in class on Wednesday. Come to class prepare to user test your + 
 
 #### Monday December 11
 * TBD
-* Your final documentation is due in class on Wednesday. Final project sites are due [here](https://github.com/rebleo/webDev_Fall2023/wiki/**-Final-Projects) on Friday by 11:59 pm
+* Your final documentation is due in class on Wednesday. Be prepared to present your process and working prototype to the class. Final project sites are due [here](https://github.com/rebleo/webDev_Fall2023/wiki/**-Final-Projects) on Friday by 11:59 pm
 
 #### Wednesday December 13
 * Final project presentations. 
