@@ -15,7 +15,7 @@ Prototypes due in class on Wednesday. Come to class prepare to user test your + 
 | Christ  |   [Final Proposal](https://docs.google.com/presentation/d/1R7NhkC9zTaEiqTD1FFLsf7URx7XLqGLygUVeN5r-eXA/edit?usp=sharing)  | yr nxt link here ||
 | Reese |   [Final Proposal](https://docs.google.com/presentation/d/1txZjlQyxsoa5EwRHYrwNtKmLqRgdITWtnFR6ga-A1Ls/edit?usp=sharing) | yr nxt link here ||
 | Checo   | [Project Proposal](https://docs.google.com/presentation/d/1yzj1FbFL1j8xMqJubiW6TJhBwcg1pkzu1pKj38K4Ld0/edit?usp=sharing)   | yr nxt link here||
-| George  | [Project Proposal](https://docs.google.com/presentation/d/1uAsCVCiLkek5uooZFrIP5xUZxxicmlZlvsGd8Gc_BDU/edit?usp=sharing)   | yr nxt link here ||
+| George  | [Project Proposal](https://docs.google.com/presentation/d/1uAsCVCiLkek5uooZFrIP5xUZxxicmlZlvsGd8Gc_BDU/edit?usp=sharing)   | [Prototype](https://github.com/George-H12/ArtShop)||
 | Jacie |  yr link here   | yr nxt link here ||
 | Sanjana  |  [Project Proposal](https://docs.google.com/presentation/d/1s6UNJHWusCPvmmHjpA4KDZyisZEA76jG4RjJV6FTVwA/edit?usp=sharing)   | yr nxt link here ||
 | Alicia  |  [Project Proposal](https://docs.google.com/presentation/d/1DMcRK_tAQgXsD79Fr3Dd588LWLJoOWokyN0DSVuhz6Y/edit?usp=sharing)   | yr nxt link here ||
