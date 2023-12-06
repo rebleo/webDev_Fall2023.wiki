@@ -12,7 +12,7 @@ Prototypes due in class on Wednesday. Come to class prepare to user test your + 
 
 | Class Participant | Proposal |Prototype | Final Documentation 
 | :---------------- | :------: | :------:  | :----: |
-| Christ  |   [Final Proposal](https://docs.google.com/presentation/d/1R7NhkC9zTaEiqTD1FFLsf7URx7XLqGLygUVeN5r-eXA/edit?usp=sharing)  | [Usability Test](http://10.18.213.231/NYUPD) ||
+| Christ  |   [Final Proposal](https://docs.google.com/presentation/d/1R7NhkC9zTaEiqTD1FFLsf7URx7XLqGLygUVeN5r-eXA/edit?usp=sharing)  | [Usability Test](http://10.18.213.231/NYUPD) | |
 | Reese |   [Final Proposal](https://docs.google.com/presentation/d/1txZjlQyxsoa5EwRHYrwNtKmLqRgdITWtnFR6ga-A1Ls/edit?usp=sharing) | yr nxt link here ||
 | Checo   | [Project Proposal](https://docs.google.com/presentation/d/1yzj1FbFL1j8xMqJubiW6TJhBwcg1pkzu1pKj38K4Ld0/edit?usp=sharing)   | yr nxt link here||
 | George  | [Project Proposal](https://docs.google.com/presentation/d/1uAsCVCiLkek5uooZFrIP5xUZxxicmlZlvsGd8Gc_BDU/edit?usp=sharing)   | [Prototype](https://github.com/George-H12/ArtShop)||
