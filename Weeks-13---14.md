@@ -18,7 +18,7 @@ Prototypes due in class on Wednesday. Come to class prepare to user test your + 
 | George  | [Project Proposal](https://docs.google.com/presentation/d/1uAsCVCiLkek5uooZFrIP5xUZxxicmlZlvsGd8Gc_BDU/edit?usp=sharing)   | [Prototype](https://github.com/George-H12/ArtShop)||
 | Jacie |  yr link here   | yr nxt link here ||
 | Sanjana  |  [Project Proposal](https://docs.google.com/presentation/d/1s6UNJHWusCPvmmHjpA4KDZyisZEA76jG4RjJV6FTVwA/edit?usp=sharing)   | yr nxt link here ||
-| Alicia  |  [Project Proposal](https://docs.google.com/presentation/d/1DMcRK_tAQgXsD79Fr3Dd588LWLJoOWokyN0DSVuhz6Y/edit?usp=sharing)   | yr nxt link here ||
+| Alicia  |  [Project Proposal](https://docs.google.com/presentation/d/1DMcRK_tAQgXsD79Fr3Dd588LWLJoOWokyN0DSVuhz6Y/edit?usp=sharing)   | [Prototype](https://alicia118.github.io/FinalProjectWebDev/index.html) ||
 | Chaemin  |  [Project Proposal](https://docs.google.com/presentation/d/16hVtBN8i35ZNVTpR9bbHGlOWl85SstRIKGvYW2_s1sY/edit?usp=sharing)   | [Prototype](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment8/assignment8.html)||
 | Ian  |  [Iam331 Proposal](https://ianmccullough123.github.io/webDevel/Week%2011/index.html)   | yr nxt link here ||
 | Taneim |  [Project Proposal](https://docs.google.com/presentation/d/1Eut5B8KPZqShOCCJA2qhdU4f4eqDu3vCkTxw02Et8Ec/edit?usp=sharing)   | [Prototype](https://www.figma.com/file/JcyI50vHfCURjS2Gm9wAfi/Whiteboard---Web-Dev-Assignments?type=whiteboard&node-id=0%3A1&t=NvgpNcGTvQ0VUojD-1) ||
