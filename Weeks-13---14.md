@@ -26,7 +26,7 @@ Prototypes due in class on Wednesday. Come to class prepare to user test your + 
 | Baraka |  [Project Proposal](https://www.figma.com/proto/dtAByKE7jH5oR2V4bRqxs6/Intro-to-Web-Dev?page-id=56%3A2&type=design&node-id=56-3&viewport=-1427%2C363%2C0.21&t=E5VT30kdsw66c9K6-1&scaling=contain&mode=design)   | [Prototype](https://barakakautsar.github.io/Intro-To-WebDev/Final_static/) ||
 | Filippa  |  [Project Proposal](https://docs.google.com/presentation/d/1vcHG30aKR70UfxSp575ihVsFv7ycgAjVT1AKZf4Zbx0/edit#slide=id.g29f16caaf86_0_32)   | [Prototype](https://www.figma.com/file/O9zpIEDRA9D5N5pbC3jHK5/Final-Project-Prototype?type=design&node-id=0%3A1&mode=design&t=AK7VAE5Y9nNkFhsS-1)||
 | Kaito  |  [Project Proposal](https://docs.google.com/presentation/d/11rW_LTRq_PUPVJkCxeddjiwD044W-sHP7ql7aFqowUI/edit?usp=sharing)   | yr nxt link here ||
-| Anna |  [Project Proposal](https://docs.google.com/presentation/d/1pyCa86MDF6IKO33zNFT6D_skcQMQTykO6QE3uUcosE4/edit?usp=sharing)   | yr nxt link here ||
+| Anna |  [Project Proposal](https://docs.google.com/presentation/d/1pyCa86MDF6IKO33zNFT6D_skcQMQTykO6QE3uUcosE4/edit?usp=sharing)   | [Prototype](https://azheng9096.github.io/IDM-Web-Dev/final-prototype/) ||
 
 ***
 
