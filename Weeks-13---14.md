@@ -19,7 +19,7 @@ Prototypes due in class on Wednesday. Come to class prepare to user test your + 
 | Jacie |  yr link here   | yr nxt link here ||
 | Sanjana  |  [Project Proposal](https://docs.google.com/presentation/d/1s6UNJHWusCPvmmHjpA4KDZyisZEA76jG4RjJV6FTVwA/edit?usp=sharing)   | yr nxt link here ||
 | Alicia  |  [Project Proposal](https://docs.google.com/presentation/d/1DMcRK_tAQgXsD79Fr3Dd588LWLJoOWokyN0DSVuhz6Y/edit?usp=sharing)   | yr nxt link here ||
-| Chaemin  |  [Project Proposal](https://docs.google.com/presentation/d/16hVtBN8i35ZNVTpR9bbHGlOWl85SstRIKGvYW2_s1sY/edit?usp=sharing)   | yr nxt link here ||
+| Chaemin  |  [Project Proposal](https://docs.google.com/presentation/d/16hVtBN8i35ZNVTpR9bbHGlOWl85SstRIKGvYW2_s1sY/edit?usp=sharing)   | [Prototype](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment8/assignment8.html)||
 | Ian  |  [Iam331 Proposal](https://ianmccullough123.github.io/webDevel/Week%2011/index.html)   | yr nxt link here ||
 | Taneim |  [Project Proposal](https://docs.google.com/presentation/d/1Eut5B8KPZqShOCCJA2qhdU4f4eqDu3vCkTxw02Et8Ec/edit?usp=sharing)   | [Prototype](https://www.figma.com/file/JcyI50vHfCURjS2Gm9wAfi/Whiteboard---Web-Dev-Assignments?type=whiteboard&node-id=0%3A1&t=NvgpNcGTvQ0VUojD-1) ||
 | Seunghwa  |  [Project Proposal](https://www.figma.com/proto/WDEBJgdCsTBFLTDG2slTG5/NYU?page-id=39%3A2&type=design&node-id=41-25&viewport=1817%2C367%2C0.3&t=MIf8vgu91iKf2hPn-1&scaling=contain&mode=design)   | [Prototype](https://www.figma.com/proto/WDEBJgdCsTBFLTDG2slTG5/NYU?page-id=60%3A43&type=design&node-id=60-51&viewport=1735%2C284%2C0.3&t=R8zU5AozQb95bzke-1&scaling=contain&mode=design) ||
