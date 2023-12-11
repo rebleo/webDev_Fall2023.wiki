@@ -17,7 +17,7 @@ Prototypes due in class on Wednesday. Come to class prepare to user test your + 
 | Checo   | [Project Proposal](https://docs.google.com/presentation/d/1yzj1FbFL1j8xMqJubiW6TJhBwcg1pkzu1pKj38K4Ld0/edit?usp=sharing)   | yr nxt link here||
 | George  | [Project Proposal](https://docs.google.com/presentation/d/1uAsCVCiLkek5uooZFrIP5xUZxxicmlZlvsGd8Gc_BDU/edit?usp=sharing)   | [Prototype](https://github.com/George-H12/ArtShop)||
 | Jacie |  yr link here   | yr nxt link here ||
-| Sanjana  |  [Project Proposal](https://docs.google.com/presentation/d/1s6UNJHWusCPvmmHjpA4KDZyisZEA76jG4RjJV6FTVwA/edit?usp=sharing)   | [Prototype](https://mysterygirl18.github.io/final_proj/welcome.html) [Content Outline](https://docs.google.com/document/d/1zfOtv89WYyb0tl-gtO_YnwR7AUMLIhiE5I_uzSsSGok/edit) ||
+| Sanjana  |  [Project Proposal](https://docs.google.com/presentation/d/1s6UNJHWusCPvmmHjpA4KDZyisZEA76jG4RjJV6FTVwA/edit?usp=sharing)   | [Prototype](https://mysterygirl18.github.io/final_proj/welcome.html) [Content Outline](https://docs.google.com/document/d/1zfOtv89WYyb0tl-gtO_YnwR7AUMLIhiE5I_uzSsSGok/edit?usp=sharing) ||
 | Alicia  |  [Project Proposal](https://docs.google.com/presentation/d/1DMcRK_tAQgXsD79Fr3Dd588LWLJoOWokyN0DSVuhz6Y/edit?usp=sharing)   | [Prototype](https://alicia118.github.io/FinalProjectWebDev/index.html) ||
 | Chaemin  |  [Project Proposal](https://docs.google.com/presentation/d/16hVtBN8i35ZNVTpR9bbHGlOWl85SstRIKGvYW2_s1sY/edit?usp=sharing)   | [Prototype](https://killerwhalee.github.io/WebDev_NYUIDM/Assignment8/assignment8.html)||
 | Ian  |  [Iam331 Proposal](https://ianmccullough123.github.io/webDevel/Week%2011/index.html)   | yr nxt link here ||
