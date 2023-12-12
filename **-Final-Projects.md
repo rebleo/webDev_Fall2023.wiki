@@ -9,7 +9,7 @@
   * Alicia 
   * Chaemin 
   * Ian 
-  * Taneim 
+  * Taneim - [Site Link](https://bluetitanium.github.io/IDM-Web-Dev-Fall-2023/Final/index.html) & [Documentation](https://github.com/BlueTitanium/IDM-Web-Dev-Fall-2023/blob/main/Final/DOCUMENTATION.md)
   * Seunghwa 
   * Baraka 
   * Filippa 
