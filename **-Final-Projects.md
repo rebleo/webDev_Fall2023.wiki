@@ -2,7 +2,7 @@
 #### Class participants' finals:
   * Christ 
   * Reese
-  * Checo [Site Link] (https://checocadena.github.io/Final.html)
+  * Checo - [Site Link](https://checocadena.github.io/Final.html)
   * George 
   * Jacie
   * Sanjana 
