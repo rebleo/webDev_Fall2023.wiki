@@ -3,7 +3,7 @@
   * Christ 
   * Reese
   * Checo - [Site Link](https://checocadena.github.io/Final.html)
-  * George 
+  * George - [Documentation](https://github.com/George-H12/ArtShop/blob/main/Documentation.md) - [Link to video](https://youtu.be/EZzNakfyxYg?si=vKeINQGYx3CC659n)
   * Jacie
   * Sanjana 
   * Alicia 
