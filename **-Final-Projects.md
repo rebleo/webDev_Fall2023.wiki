@@ -1,7 +1,7 @@
 ##### FINAL PROJECTS Due Friday December 15th by 11:59pm
 #### Class participants' finals:
   * Christ 
-  * Reese
+  * Reese [Site Link](https://reeseanspaugh03.github.io/FinalProject/index.html)
   * Checo - [Site Link](https://checocadena.github.io/Final.html)
   * George - [Documentation](https://github.com/George-H12/ArtShop/blob/main/Documentation.md) - [Link to video](https://youtu.be/EZzNakfyxYg?si=vKeINQGYx3CC659n)
   * Jacie
