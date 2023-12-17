@@ -15,7 +15,7 @@
   * [style object](https://javascript.plainenglish.io/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de)
 * Create a website using Native JS in the DOM to reflect on all Web 2.0
 * web 2.0 // social response sites:
-  * Reese
+  * Reese - [Website](https://reeseanspaugh03.github.io/Web2.0)
   * Checo - [Website](https://checocadena.github.io/Tree.html)
   * Christ - [Website](https://0christ1.github.io/Hw4)
   * George - [Website](https://george-h12.github.io/WebDevWeek8/)
